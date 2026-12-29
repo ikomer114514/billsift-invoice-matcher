@@ -1,0 +1,12 @@
+TransferWise ID,Date,Amount,Currency,Merchant,Description,Exchange To,Exchange To Amount
+CARD-DEMO-01,28-11-2026,-20.00,USD,OPENAI,Demo subscription,,
+CARD-DEMO-02,25-11-2026,-10.00,USD,GITHUB,Demo subscription,,
+CARD-DEMO-03,22-11-2026,-16.00,USD,FIGMA,Demo subscription,,
+CARD-DEMO-04,19-11-2026,-18.42,EUR,ANTHROPIC,Demo subscription,USD,20.00
+CARD-DEMO-05,16-11-2026,-20.00,USD,VERCEL,Demo subscription,,
+CARD-DEMO-06,13-11-2026,-25.00,USD,CLOUDFLARE,Demo subscription,,
+CARD-DEMO-07,10-11-2026,-12.00,USD,NOTION,Demo subscription,,
+CARD-DEMO-08,07-11-2026,-8.90,EUR,HETZNER,Demo subscription,,
+CARD-DEMO-09,04-11-2026,-10.00,USD,LINEAR,Demo subscription,,
+CARD-DEMO-10,01-11-2026,-20.00,USD,CURSOR,Demo subscription,,
+DEMO-REFUND,29-11-2026,12.00,USD,Notion,Refund,,

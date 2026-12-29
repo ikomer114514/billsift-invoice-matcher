@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title">
+<title id="title">BillSift sample report. Ten expenses, nine PDFs, two missing invoices.</title>
+<rect width="1000" height="320" rx="22" fill="#103e34"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f7f9f1">
+<text x="42" y="54" font-size="23" font-weight="700">BillSift</text>
+<text x="956" y="54" text-anchor="end" fill="#bfdfce" font-size="15" letter-spacing="1.7">SAMPLE  /  NOV 2026</text>
+<text x="42" y="119" font-size="37" font-weight="700">10 expenses. 9 PDFs. <tspan fill="#c5f47f">2 missing receipts.</tspan></text>
+<rect x="44" y="154" width="448" height="16" rx="6" fill="#aee68d"/><rect x="500" y="154" width="268" height="16" rx="6" fill="#ffce7a"/><rect x="776" y="154" width="180" height="16" rx="6" fill="#f49886"/>
+<g font-size="19" font-weight="600"><text x="44" y="205">5 matched</text><text x="500" y="205">3 to review</text><text x="776" y="205">2 missing</text></g>
+<rect x="42" y="235" width="915" height="55" rx="10" fill="#205546"/>
+<text x="60" y="270" font-size="18"><tspan fill="#ffce7a" font-weight="bold">Notion  ·  $12.00</tspan><tspan dx="32">Two PDFs fit the same charge. Check both before exporting.</tspan></text>
+</g></svg>
